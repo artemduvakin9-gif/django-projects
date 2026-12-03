@@ -7,6 +7,7 @@
 
 {% block styles %}
     <link rel="stylesheet" href="{% static 'users/static/css/pages/profile.css' %}">
+    <link rel="stylesheet" href="{% static 'blog/css/includes/post_container.css' %}">
 {% endblock styles %}
 
 {% block page_content %}
@@ -18,7 +19,7 @@
 
     {% if posts %}
         {% for post in posts %}
-            {% include 'blog/includes/product_container.html' %}
+            {% include 'blog/includes/post_container.html' %}
         {% endfor %}
     {% else %}
         <p>Постов еще нет. Загляните позже!</p>
